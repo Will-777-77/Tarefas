@@ -2,20 +2,19 @@
     display: flex;
     gap: 10px;
     
-    
 }
 .botao-add-tarefas {
     background-color: var(--cor-6);
-    color: var(--cor-principal);
+    color: var(--cor-7);
     padding: 8px;
     border: none;
     border-radius: 5px;
     cursor: pointer;
 }
 .botao-add-tarefas:hover {
-    background-color: var(--cor-3);
+    background-color: var(--cor-6);
     color: white;
-    scale: calc(1.1);
+    scale: calc(1.05);
 }
 input {
     background-color:var(--cor-6);

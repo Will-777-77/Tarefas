@@ -1,9 +1,10 @@
 :root {
-    --cor-principal: #fcac03;
-    --cor-segundaria: #fffffc;
-    --cor-3: #f3450f;
-    --cor-4: #E50E0E;
-    --cor-5:#8f1414;
+    --cor-principal: #5ebe97;
+    --cor-segundaria: #d6f7e8;
+    --cor-3: #2e7d5b;
+    --cor-4: #174d38;
+    --cor-5:#0e3b2e;
     --cor-6: #000000;
     --cor-7: rgba(240, 248, 255, 0.555);
+    --cor-8: #071D16;
 }
