@@ -1,25 +1,11 @@
 import "./Sidebar.css";
-import {SquareCheck, Check, Star } from "lucide-react";
-
+import Botao from "../botao";
 function Sidebar() {
     return (
         <nav className="conteudoBotao">
-            <button className="botao-principal">
-                <section>
-                    <SquareCheck size={20}/> Todas
-                </section> 
-                 
-            </button>
-            <button className="botao-principal">
-                <section>
-                    <Check size= {20}/>Completas
-                </section>     
-            </button>
-            <button className="botao-principal">
-                <section>
-                    <Star size={20}/> Favoritas
-                </section> 
-            </button>
+            <Botao nomeDoBotao="Todas" iconeDoBotao="SquareCheck" rota="/" />
+            <Botao nomeDoBotao="Completas" iconeDoBotao="Check" rota="/completas" />
+            <Botao nomeDoBotao="Favoritas" iconeDoBotao="Star" rota="/favoritas" />
         </nav>
     );
 }
